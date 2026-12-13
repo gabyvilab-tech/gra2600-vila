@@ -9,39 +9,58 @@
   <script src="js/include.js" defer></script>
 </head>
 
-<body>
+<body class="projects-page">
 
 <!-- PAGE TOP: filled in from includes/header.html -->
 <div id="page-top"></div>
 
+<div class="hero hero-short">
+  <img class="hero-image" src="images/home-banner.jpg" alt="">
+  <h1 class="hero-title">Projects</h1>
+</div>
+<main class="page-main">
 
-<h1>Projects</h1>
+<h3>Print Designs</h3>
 
-<section class="card-grid">
+<section class="photo-grid project-grid">
 
-  <div class="card">
-    <img class="card-image" src="images/printables.jpg" alt="Hand-lettered menu for a coffee shop">
-    <h2 class="card-title">Fonts</h2>
-    <p class="card-text">One or two sentences about what this is.</p>
+  <div class="freebie-item">
+    <a class="project-cover" href="images/Travel-Journal.pdf" target="_blank" rel="noopener">
+      <img src="images/travel.jpg" alt="Travel Journal cover">
+    </a>
+    <a class="jump-button" href="images/Travel-Journal.pdf" target="_blank" rel="noopener">View PDF</a>
   </div>
 
-  <div class="card">
-    <img class="card-image" src="images/sunset.jpg" alt="Hand-lettered menu for a coffee shop">
-    <h2 class="card-title">Branding</h2>
-    <p class="card-text">One or two sentences about what this is.</p>
+  <div class="freebie-item">
+    <a class="project-cover" href="images/Portfolio2025.pdf" target="_blank" rel="noopener">
+      <img src="images/portfolio-cover.jpg" alt="Portfolio 2025 cover">
+    </a>
+    <a class="jump-button" href="images/Portfolio2025.pdf" target="_blank" rel="noopener">View PDF</a>
   </div>
 
-  <div class="card">
-    <img class="card-image" src="images/sunset.jpg" alt="Hand-lettered menu for a coffee shop">
-    <h2 class="card-title">Print Designs</h2>
-    <p class="card-text">One or two sentences about what this is.</p>
+  <div class="freebie-item">
+    <button class="pop-thumb" popovertarget="pop-halloween">
+      <img src="images/HALLOWEEN.jpg" alt="Halloween poster design">
+    </button>
+    <div id="pop-halloween" class="pop-up" popover>
+      <img src="images/HALLOWEEN.jpg" alt="Halloween poster design">
+    </div>
+  </div>
+
+  <div class="freebie-item">
+    <button class="pop-thumb" popovertarget="pop-magspread">
+      <img src="images/MAG-SPREAD.jpg" alt="Magazine spread design">
+    </button>
+    <div id="pop-magspread" class="pop-up" popover>
+      <img src="images/MAG-SPREAD.jpg" alt="Magazine spread design">
+    </div>
   </div>
 
 </section>
 
-<!-- LINK EXAMPLES: internal + external -->
-<p>This is an internal link to another page on my own site: <a href="about.html">about page</a>.</p>
-<p>This is an external link to a site I used while building this page: <a href="https://htmlandcssguidebook.com">HTML and CSS Guidebook</a>.</p>
+</main>
+
+
 
 
 <!-- PAGE BOTTOM: filled in from includes/footer.html -->
